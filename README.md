@@ -103,7 +103,6 @@
 | 财联社 VIP 文章 | 财联社 VIP 盘中宝、研选与投资内参 | [@clsvip](https://t.me/clsvip) |
 | 金十数据闪电资讯 | 24小时极速时政、财经与大宗商品数据 | [@jin10light](https://t.me/jin10light) |
 | 风向旗参考快讯 | 互联网科技快讯与虚拟资产资讯 | [@xhqcankao](https://t.me/xhqcankao) |
-| Apple Nuts | Apple 生态动态、硬件探讨与深度观点 | [@applenuts](https://t.me/applenuts) |
 | 60秒早间阅读 | 每日 60 秒新闻速览与晨间资讯简报 | [@newspjapk](https://t.me/newspjapk) |
 
 ## 电报入门
